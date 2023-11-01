@@ -1,3 +1,3 @@
-![Heads booting on an x230](https://farm6.static.flickr.com/5574/30450989320_f6504cb662.jpg)
+![Heads booting on an x230](https://user-images.githubusercontent.com/827570/156627927-7239a936-e7b1-4ffb-9329-1c422dc70266.jpeg)
 
 The Heads documentation has migrated to https://osresearch.net
