@@ -1,1 +1,1 @@
-Migrated to http://osresearch.net/Clean-the-ME-firmware
+Migrated to https://osresearch.net/Clean-the-ME-firmware
